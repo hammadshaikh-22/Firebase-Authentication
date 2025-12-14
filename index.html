@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARTY STORE</title>
+</head>
+
+<body>
+
+    <input type="email" id="email" placeholder="Enter your email">
+    <input type="password" id="password" placeholder="Enter your password">
+    <input type="submit" value="SignUp" onclick="signUp()">
+
+
+    <script src="app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.6.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/12.6.0/firebase-auth-compat.js"></script>
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyBoFwgAEyQABUJgfR1mHLP3UBNCSHFJoIY",
+            authDomain: "party-store-311c2.firebaseapp.com",
+            projectId: "party-store-311c2",
+            storageBucket: "party-store-311c2.firebasestorage.app",
+            messagingSenderId: "250728427878",
+            appId: "1:250728427878:web:0796a437b6453039a618a7",
+            measurementId: "G-GP4HG2P2J2"
+        };
+        // console.log(firebase)
+        firebase.initializeApp(firebaseConfig);
+    </script>
+    
+</body>
+
+</html>
